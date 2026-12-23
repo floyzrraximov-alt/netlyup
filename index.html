@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NETLYUP: Raximov Samandar portfoliosi</title>
+<meta name="claude:search" content="Animated NETLYUP portfolio website of Raximov Samandar, developer and SMM specialist in Samarkand region. Uzbek and Russian, moving gradient hero, Telegram bot chat demo, stacking service cards, demo sites, videos and priced packages.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Golos+Text:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--fg:#000;--blue:#0a1f5c;--line:#ddd;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#000;--fg:#fff;--line:#333;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#000;--fg:#fff;--line:#333;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 'Golos Text',system-ui,sans-serif}
+h1,h2,h3,.s{font-family:'Playfair Display',Georgia,serif;line-height:1.1}
+.w{max-width:760px;margin:auto;padding:0 20px}
+a{color:inherit}
+.hero{background:linear-gradient(120deg,#0a1f5c,#1c6bff,#ff5fa8,#0a1f5c);background-size:300% 300%;animation:g 10s ease infinite;color:#fff;padding:18px 0 48px}
+@keyframes g{50%{background-position:100% 50%}}
+.top{display:flex;justify-content:space-between;align-items:center;font-weight:600}
+button{font:600 14px 'Golos Text',sans-serif;color:#fff;background:none;border:1px solid #fff;border-radius:30px;padding:8px 14px;cursor:pointer}
+h1{font-size:clamp(42px,12vw,84px);margin:48px 0 16px;animation:up 1s both}
+@keyframes up{from{opacity:0;transform:translateY(40px)}}
+.btn{display:inline-block;background:#fff;color:#000;border-radius:30px;padding:12px 20px;margin-top:20px;text-decoration:none;font-weight:600}
+.chat{max-width:300px;margin:36px auto 0;background:#fff;color:#000;border-radius:28px;padding:16px;display:flex;flex-direction:column;gap:8px;box-shadow:0 30px 60px #0006;animation:fl 5s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-12px)}}
+.chat p{background:#eef1f8;border-radius:16px;padding:8px 12px;align-self:flex-start;animation:up .5s both}
+.chat .me{background:var(--blue);color:#fff;align-self:flex-end}
+.chat p:nth-child(2){animation-delay:1s}.chat p:nth-child(3){animation-delay:2s}.chat p:nth-child(4){animation-delay:3s}
+.mq{overflow:hidden;white-space:nowrap;background:#d8ff4f;color:#000;padding:14px 0;font-size:24px}
+.mq div{display:inline-block;animation:m 16s linear infinite}
+@keyframes m{to{transform:translateX(-50%)}}
+section{padding-top:64px}
+h2{font-size:36px;margin-bottom:20px}
+.card{position:sticky;top:calc(env(safe-area-inset-top,0px) + 16px);min-height:220px;border-radius:24px;padding:28px;margin-bottom:18px;color:#000}
+.card h3{font-size:32px;margin-bottom:10px}
+.pr{display:flex;align-items:flex-end;min-height:230px;border-radius:24px;padding:24px;margin-bottom:16px;color:#fff;text-decoration:none;overflow:hidden;position:relative}
+.pr:before{content:"";position:absolute;width:220px;height:220px;border-radius:50%;right:-40px;top:-50px;background:#ffffff40;transition:transform .6s;animation:fl 6s ease-in-out infinite}
+.pr:hover:before,.pr:active:before{transform:scale(1.8)}
+.pr b{font-size:34px;display:block}
+.row{display:block;border-top:1px solid var(--line);padding:18px 0;font-size:22px}
+table{width:100%;border-collapse:collapse;text-align:center;font-size:14px}
+td,th{padding:13px 3px;border-bottom:1px solid var(--line)}
+td:first-child{text-align:left}
+td:last-child,th:last-child{background:var(--blue);color:#fff}
+footer{text-align:center;padding:72px 0 32px}
+.name{font-size:clamp(48px,16vw,130px);margin-top:48px;background:linear-gradient(90deg,#1c6bff,#ff5fa8,#1c6bff);background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:g 5s linear infinite}
+.js .v{opacity:0;transform:translateY(40px);transition:.8s}
+.js .v.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.il{display:block;width:100%;max-width:280px;margin:20px auto 0;overflow:visible}
+.pr{flex-direction:column;align-items:flex-start}
+.pr .il{position:relative;width:170px;margin:0 auto 20px}
+.fl{animation:fl 4s ease-in-out infinite}
+.spin{animation:sp 18s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+.pop{animation:pop 4s infinite both}@keyframes pop{0%,8%{opacity:0;transform:translateY(12px)}22%,90%{opacity:1;transform:none}}
+.bar{transform-box:fill-box;transform-origin:bottom;animation:bar 2.5s ease infinite alternate}@keyframes bar{from{transform:scaleY(.3)}}
+.cur{animation:cur 4s linear infinite}@keyframes cur{to{transform:translateX(196px)}}
+.d1{animation-delay:.5s}.d2{animation-delay:1s}
+.mk{background:#fff;color:#000;border-radius:18px;max-width:300px;margin:20px auto 0;overflow:hidden;box-shadow:0 16px 30px #0003;font-size:13px;line-height:1.35}
+.adr{display:flex;justify-content:space-between;background:#eee;color:#000;padding:7px 12px;font-size:11px}
+.tag{background:#000;color:#fff;border-radius:9px;padding:0 8px}
+.pic{text-align:center;font-size:48px;padding:22px 0;background:linear-gradient(140deg,#c2321f,#ffb03c)}
+.li{display:flex;justify-content:space-between;padding:7px 12px;border-bottom:1px solid #eee}
+.go{background:#0a1f5c;color:#fff;text-align:center;border-radius:20px;margin:10px 12px 12px;padding:8px}
+.bub{background:#eef1f8;border-radius:14px;padding:7px 11px;margin:9px 10px;width:fit-content;max-width:85%}
+.me2{background:#0a1f5c;color:#fff;margin-left:auto}
+.keys{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:0 10px}
+.keys span{border:1px solid #1c6bff;border-radius:8px;text-align:center;padding:5px}
+.st{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;padding:12px 4px;font-size:11px}.st b{display:block;font-size:18px}
+.ch{display:flex;align-items:flex-end;gap:8px;height:90px;padding:0 14px 12px}
+.ch i{flex:1;background:#1c6bff;border-radius:5px 5px 0 0;transform-origin:bottom;animation:bar 2.5s ease infinite alternate}
+.reel{display:flex;flex-direction:column;align-items:center;gap:6px;padding:20px;font-size:64px;color:#fff;background:linear-gradient(160deg,#14063a,#c2321f)}
+.reel b{font-size:26px}.reel small{font-size:13px}
+.tl{display:flex;gap:3px;padding:10px}.tl i{height:22px;border-radius:5px}
+.shot{display:block;align-self:stretch;background:#0005;border-radius:14px;overflow:hidden;margin-bottom:18px;text-align:center}
+.shot .adr{justify-content:flex-start}
+.shot i{display:block;font-size:23px;padding-top:14px}
+.shot .il{width:130px;margin:12px auto 18px}
+</style>
+</head>
+<body>
+<header class="hero"><div class="w">
+<div class="top"><span>NETLYUP</span><button id="lang">Русский</button></div>
+<h1 data-r="Ваш бизнес оживает в интернете">Biznesingiz internetda jonlanadi</h1>
+<p data-r="Я Самандар, разработчик и SMM-специалист из Самаркандской области.">Men Samandar, Samarqand viloyatidan developer va SMM mutaxassisiman.</p>
+<a class="btn" href="https://t.me/netlyup" target="_blank" rel="noopener" data-r="Начать проект">Loyihani boshlash</a>
+<div class="chat">
+<small data-r="Пример Telegram-бота">Telegram bot namunasi</small>
+<p data-r="Здравствуйте! Что закажете?">Assalomu alaykum! Nima buyurtma qilasiz?</p>
+<p class="me" data-r="2 пиццы 🍕">2 ta pitsa 🍕</p>
+<p data-r="Заказ принят ✅">Buyurtma qabul qilindi ✅</p>
+</div>
+</div></header>
+<div class="mq s"><div id="mq">Web-sayt ✦ Telegram bot ✦ SMM ✦ Video edit ✦ Data analytics ✦&nbsp;</div></div>
+<main class="w">
+<section>
+<h2 data-r="Услуги">Xizmatlar</h2>
+<div class="card" style="background:#d8ff4f"><h3 data-r="Веб-сайт">Veb-sayt</h3><p data-r="Frontend, backend и JavaScript.">Frontend, backend va JavaScript.</p><div class="mk"><div class="adr"><span>restoran.uz</span><span class="tag" data-r="Пример">Namuna</span></div><div class="pic">🍕🍔🥗</div><div class="li"><span class="" data-r="Пицца">Pitsa</span><b>65 000</b></div><div class="li"><span class="" data-r="Бургер">Burger</span><b>35 000</b></div><div class="go" data-r="Заказать">Buyurtma berish</div></div></div>
+<div class="card" style="background:#8fd6ff"><h3>Telegram bot</h3><p data-r="Заказы и связь с клиентами.">Buyurtma va mijozlar bilan aloqa.</p><div class="mk"><div class="adr"><span>@restoran_bot</span><span class="tag" data-r="Пример">Namuna</span></div><div class="bub" data-r="Что закажете?">Nima buyurtma qilasiz?</div><div class="keys"><span class="" data-r="🍕 Пицца">🍕 Pitsa</span><span class="" data-r="🍔 Бургер">🍔 Burger</span><span class="" data-r="🥤 Напитки">🥤 Ichimlik</span><span class="" data-r="🛒 Корзина">🛒 Savat</span></div><div class="bub me2" data-r="2 пиццы">2 ta pitsa</div><div class="bub" data-r="Принято ✅ Доставим за 30 минут">Qabul qilindi ✅ 30 daqiqada yetkazamiz</div></div></div>
+<div class="card" style="background:#ffa8cf"><h3 data-r="SMM и аналитика">SMM va analitika</h3><p data-r="Ведение аккаунтов и анализ результатов.">Akkauntlarni yuritish va natijalar tahlili.</p><div class="mk"><div class="adr"><span>Instagram</span><span class="tag" data-r="Пример">Namuna</span></div><div class="st"><div><b>1 250</b><span class="" data-r="Подписчики">Obunachi</span></div><div><b>8 400</b><span class="" data-r="Просмотры">Ko‘rishlar</span></div><div><b>96</b><span class="" data-r="Заказы">Buyurtma</span></div></div><div class="ch"><i style="height:30%"></i><i style="height:45%"></i><i style="height:40%"></i><i style="height:60%"></i><i style="height:72%"></i><i style="height:100%"></i></div></div></div>
+<div class="card" style="background:#ffd84f"><h3 data-r="Видеомонтаж">Video montaj</h3><p data-r="Для рекламы и соцсетей.">Reklama va ijtimoiy tarmoqlar uchun.</p><div class="mk"><div class="adr"><span>Reels</span><span class="tag" data-r="Пример">Namuna</span></div><div class="reel"><span class="fl">🍔</span><b>▶</b><small class="" data-r="Блюдо дня: 35 000 сум">Kun taomi: 35 000 so‘m</small></div><div class="tl"><i style="flex:2;background:#ff5fa8"></i><i style="flex:3;background:#1c6bff"></i><i style="flex:1;background:#0a1f5c"></i></div></div></div>
+</section>
+<section class="v">
+<h2 data-r="Демо-проекты">Namuna loyihalar</h2>
+<a class="pr" style="background:linear-gradient(140deg,#c2321f,#2b0a05)" href="https://impasto-restaurant.framer.website/" target="_blank" rel="noopener"><span class="shot"><span class="adr">impasto-restaurant.framer.website</span><i class="s">Pizza Beyond Ordinary.</i><svg class="il spin" viewBox="0 0 140 140" aria-hidden="true"><circle cx="70" cy="70" r="66" fill="#e3a14f"/><circle cx="70" cy="70" r="55" fill="#ffd66b"/><path d="M70 6v128M6 70h128" stroke="#c98633" stroke-width="2"/><g fill="#b3261e"><circle cx="48" cy="46" r="12"/><circle cx="92" cy="50" r="12"/><circle cx="50" cy="94" r="12"/><circle cx="94" cy="92" r="11"/></g><g fill="#3f8f3a"><ellipse cx="70" cy="68" rx="10" ry="5"/><ellipse cx="34" cy="70" rx="5" ry="9"/><ellipse cx="72" cy="108" rx="9" ry="5"/></g></svg></span><span><b class="s">Impasto</b><span data-r="Сайт для ресторана и фастфуда">Restoran va fastfud uchun sayt</span></span></a>
+<a class="pr" style="background:linear-gradient(140deg,#7a3cff,#14063a)" href="https://luxeparfum.framer.website/" target="_blank" rel="noopener"><span class="shot"><span class="adr">luxeparfum.framer.website</span><i class="s">Luxe Parfum</i><svg class="il fl" viewBox="0 0 140 150" aria-hidden="true"><rect x="52" y="6" width="36" height="30" rx="5" fill="#f4d27a"/><rect x="60" y="36" width="20" height="14" fill="#fff"/><rect x="24" y="50" width="92" height="96" rx="22" fill="#fff4" stroke="#fff" stroke-width="3"/><rect x="31" y="88" width="78" height="51" rx="15" fill="#ff5fa8"/><rect x="44" y="72" width="52" height="30" rx="4" fill="#fff"/><path d="M54 87h32" stroke="#14063a" stroke-width="4" stroke-linecap="round"/></svg></span><span><b class="s">Luxe Parfum</b><span data-r="Сайт для парфюмерного магазина">Atir do‘koni uchun sayt</span></span></a>
+</section>
+<section class="v">
+<h2 data-r="Видео">Videolar</h2>
+<a class="row s" href="https://t.me/netlyup/15" target="_blank" rel="noopener" data-r="▶ Смотреть видео 1">▶ 1-videoni ko‘rish</a>
+<a class="row s" href="https://t.me/netlyup/16" target="_blank" rel="noopener" data-r="▶ Смотреть видео 2">▶ 2-videoni ko‘rish</a>
+</section>
+<section class="v">
+<h2 data-r="Пакеты">Paketlar</h2>
+<table>
+<tr><th data-r="Пакет">Paket</th><th>1</th><th>2</th><th>3</th><th>4</th></tr>
+<tr><td data-r="Сайт">Sayt</td><td>✓</td><td>–</td><td>✓</td><td>✓</td></tr>
+<tr><td>Telegram bot</td><td>✓</td><td>✓</td><td>–</td><td>✓</td></tr>
+<tr><td data-r="Аналитика">Analitika</td><td>–</td><td>✓</td><td>–</td><td>✓</td></tr>
+<tr><td>SMM</td><td>–</td><td>–</td><td>✓</td><td>✓</td></tr>
+<tr><td data-r="Цена">Narxi</td><td><b>$335</b></td><td><b>$170</b></td><td><b>$250</b></td><td><b>$470</b></td></tr>
+</table>
+</section>
+</main>
+<footer class="w v">
+<h2 data-r="Готовы начать?">Boshlashga tayyormisiz?</h2>
+<a class="btn" style="background:var(--blue);color:#fff" href="https://t.me/netlyup" target="_blank" rel="noopener">Telegram: @netlyup</a>
+<div class="name s">Samandar</div>
+</footer>
+<script>
+var d=document,q=function(s){return d.querySelectorAll(s)};
+var m=d.getElementById('mq');m.textContent+=m.textContent;
+var b=d.getElementById('lang');
+b.onclick=function(){q('[data-r]').forEach(function(e){var t=e.textContent;e.textContent=e.dataset.r;e.dataset.r=t});var ru=d.documentElement.lang==='uz';d.documentElement.lang=ru?'ru':'uz';b.textContent=ru?'O‘zbekcha':'Русский'};
+if('IntersectionObserver'in window){d.documentElement.classList.add('js');var o=new IntersectionObserver(function(a){a.forEach(function(x){if(x.isIntersecting)x.target.classList.add('on')})});q('.v').forEach(function(e){o.observe(e)})}
+</script>
+</body>
+</html>
